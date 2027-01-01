@@ -75,7 +75,7 @@
     "fast-check": "^4.5.3",
     "fetch-h2": "^3.0.2",
     "globals": "^17.3.0",
-    "mocha": "^11.7.5",
+    "mocha": "^12.0.3",
     "strip-comments": "^2.0.1",
     "synchronized-promise": "^0.3.1",
     "tsc-alias": "^1.8.16",
